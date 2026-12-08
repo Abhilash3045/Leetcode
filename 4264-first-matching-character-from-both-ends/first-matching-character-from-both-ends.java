@@ -1,15 +1,9 @@
 class Solution {
     public int firstMatchingIndex(String s) {
-
-        String r = new StringBuilder(s).reverse().toString();
-
-        for (int i = 0; i < s.length(); i++) {
-
-            if (s.charAt(i) == r.charAt(i)) {
-                return i;
-            }
+        int n=s.length();
+        for(int i=0;i<n;i++){
+            if(s.charAt(i)==s.charAt(n-i-1))return i;
         }
-
         return -1;
     }
 }
