@@ -1,17 +1,8 @@
-public class Solution
-{
-    public int FirstMatchingIndex(string s)
-    {
-        string r = new string(s.Reverse().ToArray());
-
-        for (int i = 0; i < s.Length; i++)
-        {
-            if (s[i] == r[i])
-            {
+public class Solution {
+    public int FirstMatchingIndex(string s) {
+        for(int i = 0; i <= s.Length / 2; i++)
+            if(s[i] == s[s.Length - i - 1])
                 return i;
-            }
-        }
-
         return -1;
     }
 }
